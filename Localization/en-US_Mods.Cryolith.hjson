@@ -1,0 +1,209 @@
+# This file will automatically update with entries for new content after a build and reload.
+
+Items: {
+	Archeon: {
+		DisplayName: Archeon
+		Tooltip: A greater greatsword
+	}
+
+	ArchaicCore: {
+		DisplayName: Archaic Core
+		Tooltip: A core made of the finest rare earth materials
+	}
+
+	ArcheaicCore: {
+		DisplayName: Archeaic Core
+		Tooltip: A core made of the finest rare earth materials
+	}
+
+	Elim: {
+		DisplayName: Primordial Papercut
+		Tooltip: Forged with the fibres of the gods [Unobtainable]
+	}
+
+	PlantFibre: {
+		DisplayName: Plant Fibre
+		Tooltip: A stringy material used for basic crafting
+	}
+
+	FlareRitfle: {
+		DisplayName: Flare Rifle
+		Tooltip: A flare gun but with high speed
+	}
+
+	SkySourceBossBag: {
+		DisplayName: Skybound Sorcerer Treasure Bag 
+		Tooltip: Open it in your inventory for some goodies! [Unobtainable]
+	}
+
+	SkySourceSummon: {
+		DisplayName: Airborne Entangler
+		Tooltip: Summons the Skybound Sorcerer [Unobtainable]
+	}
+
+	Iceshot: {
+		DisplayName: Iceshot
+		Tooltip: The long-ranged ice machine [Unobtainable]
+	}
+
+	Cryoshot: {
+		DisplayName: Cryorifle
+		Tooltip: A frost-spewing frost-rifle [Unobtainable]
+	}
+
+	GlacialStorm: {
+		DisplayName: Glacial Storm
+		Tooltip: Shoots 3 frosty magic bolts in a row [Unobtainable]
+	}
+
+	Inkling: {
+		DisplayName: Inkling
+		Tooltip: 12% increased movement speed, 35% longer breath time but -5 defence. I have an inkling that this item is helpful... [Unobtainable]
+	}
+
+	Oceani: {
+		DisplayName: Tidal Fragments
+		Tooltip: A natural battery to power the abyssal souls of the ocean [Unobtainable]
+	}
+
+	Skyborne: {
+		DisplayName: Skyborne Blade
+		Tooltip: A blade made with the purest essence of the skies above [Unobtainable]
+	}
+
+	Soarling: {
+		DisplayName: Soralith
+		Tooltip: Shoots arrays of 3 tightly packed arrows [Unobtainable]
+	}
+
+	CharmCryoBliz: {
+		DisplayName: Charm Of The Living Blizzard
+		Tooltip: Grants increased health. Gives extra defence and movement speed based on day or night cycle [Unobtainable]
+	}
+
+	BindingIcicle: {
+		DisplayName: Binding Icicle
+		Tooltip: Now includes a FREE expansion kit! Pick out replacement icicles when your originals give out [Unobtainable]
+	}
+
+	Frigidfrag: {
+		DisplayName: Frigid Fragment
+		Tooltip: Used to craft various frozen, frosty, and frigid objects [Unobtainable]
+	}
+
+	Aerobar: {
+		DisplayName: Aerolite Bar
+		Tooltip: Used for making the ancient crafts of the skies
+	}
+
+	AeroOres: {
+		DisplayName: Aerolite Ore
+		Tooltip: A rare ore found floating in the sky
+	}
+
+	Splicers: {
+		DisplayName: Aerolite Spear
+		Tooltip: Pierces through enemies with the power of the wind
+	}
+
+	AeroBreastPlate: {
+		DisplayName: Aerolite Breastplate
+		Tooltip: 10% increased ranged damage
+	}
+
+	AeroGreaves: {
+		DisplayName: Aerolite Greaves
+		Tooltip: 8% increased movement speed
+	}
+
+	AeroHelmet: {
+		DisplayName: Aerolite Helmet
+		Tooltip: 5% increased critical strike chance
+	}
+
+	AeroSplice: {
+		DisplayName: Aerolite Bow
+		Tooltip: Fires arrows infused with sky energy
+	}
+
+	CharmCryoBlizs: {
+		DisplayName: Charm Of The Living Blizzard
+		Tooltip: Grants a protective shield of winter frost [Unobtainable]
+	}
+
+	FrostFist: {
+		DisplayName: Frost Fist
+		Tooltip: Punch your enemies with icy force [Unobtainable]
+	}
+
+	ArmEqui: {
+		DisplayName: Arm Of The Equinox
+		Tooltip: Balanced with the power of day and night [Unobtainable] 
+	}
+
+	FrostFists: {
+		DisplayName: Frost Fist
+		Tooltip: Punch your enemies with icy force [Unobtainable]
+	}
+
+	GlacialStorms: {
+		DisplayName: Glacial Storms
+		Tooltip: Summons a massive blizzard on your enemies [Unobtainable]
+	}
+
+	skyboundMask: {
+		DisplayName: Skybound Sorcerer Mask
+		Tooltip: Vanity item [Unobtainable]
+	}
+
+	skysourceRelic: {
+		DisplayName: Skybound Sorcerer Relic
+		Tooltip: Master Mode reward [Unobtainable]
+	}
+
+	skysourceTrophies: {
+		DisplayName: Skybound Sorcerer Trophy
+		Tooltip: A token of victory over the Skybound Sorcerer [Unobtainable]
+	}
+
+	FibreBreastPlate: {
+		DisplayName: Fibre Breastplate
+		Tooltip: Basic chest protection made from woven plants
+	}
+
+	FibreGreaves: {
+		DisplayName: Fibre Greaves
+		Tooltip: Basic leg protection made from woven plants
+	}
+
+	FibreHelmet: {
+		DisplayName: Fibre Helmet
+		Tooltip: Basic head protection made from woven plants
+	}
+}
+
+NPCs: {
+	ForestSlime.DisplayName: Forest Slime
+	KelpySlime.DisplayName: Kelpy Slime
+	SkySource.DisplayName: Skybound Sorcerer
+	Abyssdwl.DisplayName: Abyss Dweller
+	DeepFeed.DisplayName: Aqua Scrowler
+	StoneSlime.DisplayName: Stone Slime
+}
+
+Projectiles: {
+	Cryoshot.DisplayName: Cryoshot
+	Ices.DisplayName: Ice
+	CryoshotProj.DisplayName: Cryoshot Proj
+	BrightBolt.DisplayName: BrightBolt
+	HomingIce.DisplayName: Homing Ice
+	Iceflail.DisplayName: Iceflail
+	Splicer.DisplayName: Splicer
+}
+
+Tiles.AeroOre.MapEntry: Aero Ore
+
+WorldGen: {
+	WorldGenTutorialOresPassMessage: Generating tutorial ores...
+	AeropassMessage: Generating aerolite deposits...
+}
