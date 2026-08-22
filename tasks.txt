@@ -1,14 +1,20 @@
-- icon
-- learn githut
-
+- commit to git
+- push to github
+- publish 
 
 upd 2
 - sack o stuff accesorie
 - blazing bridge
 - boss
 - plant fibre whip 
+- resprite flare ritfle
+- retexture slimes
+- basalt
+- shroom slime
 - oceani uses (early melee set)
+- desert gypsum (like granite)
+- desert citrine (like lead)
 - sky spires
 
 
-- is thgis only on the test branch?
+- is thgis only on the test branch?i
