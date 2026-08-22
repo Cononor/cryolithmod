@@ -7,7 +7,7 @@ upd 2
 - blazing bridge
 - boss
 - plant fibre whip 
-- resprite flare ritfle
+- resprite flare ri
 - retexture slimes
 - basalt
 - shroom slime
