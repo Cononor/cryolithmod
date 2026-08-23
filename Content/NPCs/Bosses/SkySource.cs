@@ -1,5 +1,5 @@
 using System.Numerics;
-using Cryolith.Common.Systems;
+using Cryolith.Common.Systems.BossDowned;
 using Cryolith.Content.Items.Armour.Vanity.BossMasks;
 using Cryolith.Content.Items.Consumables;
 using Cryolith.Content.Items.Weapons.Magic.GlacialStorm;

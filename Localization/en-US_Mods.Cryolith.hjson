@@ -32,7 +32,7 @@ Items: {
 	}
 
 	SkySourceBossBag: {
-		DisplayName: Skybound Sorcerer Treasure Bag 
+		DisplayName: Skybound Sorcerer Treasure Bag
 		Tooltip: Open it in your inventory for some goodies! [Unobtainable]
 	}
 
@@ -138,7 +138,7 @@ Items: {
 
 	ArmEqui: {
 		DisplayName: Arm Of The Equinox
-		Tooltip: Balanced with the power of day and night [Unobtainable] 
+		Tooltip: Balanced with the power of day and night [Unobtainable]
 	}
 
 	FrostFists: {
@@ -206,4 +206,5 @@ Tiles.AeroOre.MapEntry: Aero Ore
 WorldGen: {
 	WorldGenTutorialOresPassMessage: Generating tutorial ores...
 	AeropassMessage: Generating aerolite deposits...
+	ScarabShrineMessage: Mods.Cryolith.WorldGen.ScarabShrineMessage
 }
