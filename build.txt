@@ -1,3 +1,4 @@
 displayName = Cyrolith
 author = Unfinity
 version = 1.0.0
+modReferences = StructureHelper

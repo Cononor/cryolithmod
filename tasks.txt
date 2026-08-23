@@ -1,8 +1,5 @@
-- commit to git
-- push to github
-- publish 
 
-upd 2
+upd 2.0.0
 - sack o stuff accesorie
 - blazing bridge
 - boss
