@@ -1,8 +1,15 @@
 
-
-upd 2
+upd 2.0.0
 - sack o stuff accesorie
 - blazing bridge
+- boss
 - plant fibre whip 
+- resprite flare ri
+- retexture slimes
+- basalt
+- shroom slime
 - oceani uses (early melee set)
+- desert gypsum (like granite)
+- desert citrine (like lead)
 - sky spires
+
