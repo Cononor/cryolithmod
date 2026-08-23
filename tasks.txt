@@ -13,5 +13,3 @@ upd 2.0.0
 - desert citrine (like lead)
 - sky spires
 
-
-- is thgis only on the test branch?i
