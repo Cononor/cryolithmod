@@ -32,8 +32,8 @@ namespace Cryolith.Systems.Genpasses
 
     public class ScarabShrinePass : GenPass
     {
-        private const int MinStructuresToPlace = 4;
-        private const int MaxStructuresToPlace = 7;
+        private const int MinStructuresToPlace = 2;
+        private const int MaxStructuresToPlace = 4;
         private const int MaxAttempts = 10000;
 
         public ScarabShrinePass(string name, float loadWeight) : base(name, loadWeight) { }

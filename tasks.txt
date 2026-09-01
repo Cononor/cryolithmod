@@ -1,15 +1,43 @@
 
 upd 2.0.0
-- sack o stuff accesorie
-- blazing bridge
-- boss
-- plant fibre whip 
-- resprite flare ri
-- retexture slimes
-- basalt
+- basalt 1
+- oceani uses 3 (summoner set with whip)
+
+Basalt Biome
+
+- make baslt Wall sprite
+- fix dust in basalt wall tile and basalt block tile
+
+- Structures
+    - pipes
+    - refinery
+    - bridge
+    - Walls
+    - hellstone blobs
+
+upd 3.0.0 
+
+- shroom, jungle and ocean
+- slime cove procedural
+- oceani summon
 - shroom slime
-- oceani uses (early melee set)
-- desert gypsum (like granite)
-- desert citrine (like lead)
-- sky spires
+- shroom neemies
+- box jellyfish
+- shroom ores 
+- shroom strucutres
+- smooth citrine
+- jungle and ocean
+- jungle village
+
+upd 4.0.0
+
+- skysource
+- blueheart made of air ocean and ice
+
+further down
+
+- gate gaurdian
+- the god dimension
+- the ocena dimension
+- prism that you get through gp to summon gate gaurdian
 

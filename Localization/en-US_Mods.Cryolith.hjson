@@ -138,7 +138,7 @@ Items: {
 
 	ArmEqui: {
 		DisplayName: Arm Of The Equinox
-		Tooltip: Balanced with the power of day and night [Unobtainable]
+		Tooltip: Balanced with the power of day and night [Unobtainablentnt]
 	}
 
 	FrostFists: {
@@ -180,6 +180,56 @@ Items: {
 		DisplayName: Fibre Helmet
 		Tooltip: Basic head protection made from woven plants
 	}
+
+	Citrinebar: {
+		DisplayName: Citrine Bars
+		Tooltip: ""
+	}
+
+	CitrineOres: {
+		DisplayName: Citrine Ore
+		Tooltip: ""
+	}
+
+	CitrineStaff: {
+		DisplayName: Citrine Staff
+		Tooltip: Scepter Of The Citrinus
+	}
+
+	CitrineBreastPlate: {
+		DisplayName: Citrine Breast Plate
+		Tooltip: ""
+	}
+
+	CitrineGreaves: {
+		DisplayName: Citrine Greaves
+		Tooltip: ""
+	}
+
+	CitrineHelmet: {
+		DisplayName: Citrine Helmet
+		Tooltip: ""
+	}
+
+	CitrineAmulet: {
+		DisplayName: Citrine Amulet
+		Tooltip: ""
+	}
+
+	CitriniusStaff: {
+		DisplayName: Citrinius Staff
+		Tooltip: ""
+	}
+
+	BasaltBlockItem: {
+		DisplayName: Basalt Block Item
+		Tooltip: ""
+	}
+
+	BasaltWallItem: {
+		DisplayName: Basalt Wall Item
+		Tooltip: ""
+	}
 }
 
 NPCs: {
@@ -199,12 +249,34 @@ Projectiles: {
 	HomingIce.DisplayName: Homing Ice
 	Iceflail.DisplayName: Iceflail
 	Splicer.DisplayName: Splicer
+	CitrineStaffProj.DisplayName: Citrine Staff Proj
 }
 
-Tiles.AeroOre.MapEntry: Aero Ore
+Tiles: {
+	AeroOre.MapEntry: Aero Ore
+	CitrineOre.MapEntry: Citrine Ore
+	BasaltBlockTile.MapEntry: Basalt Block Tile
+}
 
 WorldGen: {
 	WorldGenTutorialOresPassMessage: Generating tutorial ores...
 	AeropassMessage: Generating aerolite deposits...
 	ScarabShrineMessage: Mods.Cryolith.WorldGen.ScarabShrineMessage
+	IglooMessage: Mods.Cryolith.WorldGen.IglooMessage
+	BuildingSpire: Mods.Cryolith.WorldGen.BuildingSpire
+	CravingSlimeCoves: Mods.Cryolith.WorldGen.CravingSlimeCoves
+	CarvingSlimyCovesMessages: Mods.Cryolith.WorldGen.CarvingSlimyCovesMessages
+	CitrineOreMessage: Mods.Cryolith.WorldGen.CitrineOreMessage
+}
+
+Biomes: {
+	BasaltBiome: {
+		DisplayName: Basalt Biome
+		TownNPCDialogueName: the Basalt Biome
+	}
+
+	BasaltUndergroundBiome: {
+		DisplayName: Basalt Underground Biome
+		TownNPCDialogueName: the Basalt Underground Biome
+	}
 }
