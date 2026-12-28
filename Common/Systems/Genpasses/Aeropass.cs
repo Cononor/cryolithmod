@@ -22,7 +22,7 @@ namespace Cryolith.Systems.Genpasses
 
         public override void ModifyWorldGenTasks(List<GenPass> tasks, ref double totalWeight)
         {
-            int shiniesIndex = tasks.FindIndex(genpass => genpass.Name.Equals("Shinies"));
+            int shiniesIndex = tasks.FindIndex(genpass => genpass.Name.Equals("Spawn Point"));
             if (shiniesIndex != -1)
             {
                 tasks.Insert(shiniesIndex + 1, new AeropassGenPass("World Gen Tutorial Ores (AeroOre)", 100f));
@@ -32,46 +32,54 @@ namespace Cryolith.Systems.Genpasses
 
     public class AeropassGenPass : GenPass
     {
+        // How far (in tiles) an ore blob's center must be from the world
+        // spawn point horizontally before it's allowed to place.
+        private const int MinDistanceFromSpawn = 150;
+
         public AeropassGenPass(string name, float loadWeight) : base(name, loadWeight) { }
 
         protected override void ApplyPass(GenerationProgress progress, GameConfiguration configuration)
         {
-            progress.Message = Cryolith.Systems.Genpasses.AeropassSystem.AeropassMessage.Value;
+            progress.Message = AeropassSystem.AeropassMessage.Value;
 
-            int attempts = (int)((Main.maxTilesX * Main.maxTilesY) * 5E-06); 
+            int attempts = (int)((Main.maxTilesX * Main.maxTilesY) * 5E-06);
 
-            int minDepth = 10; // Slightly below absolute top bounds to prevent clipping out of bounds
-            int maxDepth = (int)GenVars.worldSurfaceLow + 20; 
+            int minDepth = 10;
+            int maxDepth = (int)GenVars.worldSurfaceLow + 20;
+            int topHalfMaxDepth = minDepth + (maxDepth - minDepth) / 2;
+
+            int quarterX = Main.maxTilesX / 4;
+            int minX = quarterX;
+            int maxX = Main.maxTilesX - quarterX;
 
             int aeroOreTileType = ModContent.TileType<AeroOre>();
 
             for (int k = 0; k < attempts; k++)
             {
-                int centerX = WorldGen.genRand.Next(50, Main.maxTilesX - 50); // Keep away from ocean map borders
-                int centerY = WorldGen.genRand.Next(minDepth, maxDepth);
+                int centerX = WorldGen.genRand.Next(minX, maxX);
 
-                // Set a random radius for the pure ore island blob (e.g., between 3 and 7 blocks wide radius)
+                // Skip anything too close to the spawn point horizontally
+                if (Math.Abs(centerX - Main.spawnTileX) < MinDistanceFromSpawn)
+                    continue;
+
+                int centerY = WorldGen.genRand.Next(minDepth, topHalfMaxDepth);
+
                 int radius = WorldGen.genRand.Next(3, 8);
 
-                // Custom circular blob loop to force 100% ore tiles and bypass vanilla biome filling
                 for (int x = centerX - radius; x <= centerX + radius; x++)
                 {
                     for (int y = centerY - radius; y <= centerY + radius; y++)
                     {
-                        // Check if coordinate is within the boundaries of the world map array
                         if (WorldGen.InWorld(x, y))
                         {
-                            // Equation to shape it like a natural round blob instead of a strict square box
                             if ((x - centerX) * (x - centerX) + (y - centerY) * (y - centerY) <= radius * radius)
                             {
                                 Tile tile = Main.tile[x, y];
-                                
-                                // Place the ore block cleanly
-                                tile.ClearEverything(); // Wipe air or underlying biome blocks completely
+
+                                tile.ClearEverything();
                                 tile.HasTile = true;
                                 tile.TileType = (ushort)aeroOreTileType;
-                                
-                                // Frame the tiles so they merge and texture cleanly with neighbors
+
                                 WorldGen.SquareTileFrame(x, y, true);
                             }
                         }

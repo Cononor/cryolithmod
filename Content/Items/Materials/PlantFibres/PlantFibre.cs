@@ -14,7 +14,7 @@ namespace Cryolith.Content.Items.Materials.PlantFibres
             Item.value = Item.buyPrice(silver: 7);
             Item.rare = ItemRarityID.Blue;
             Item.autoReuse = true;
-            Item.maxStack = 999;
+            Item.maxStack = 9999;
         }
 
     }

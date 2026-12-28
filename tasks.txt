@@ -1,15 +1,18 @@
 
-upd 2.0.0
-- sack o stuff accesorie
-- blazing bridge
-- boss
-- plant fibre whip 
-- resprite flare ri
-- retexture slimes
-- basalt
-- shroom slime
-- oceani uses (early melee set)
-- desert gypsum (like granite)
-- desert citrine (like lead)
-- sky spires
+upd 1.1.0
+
+- video
+- push to git / github
+- skybound and hellsent update
+
+
+
+TBA
+
+- Ambush of the Ashes
+- Gravlarr PH boss
+- more uses for aero and citrine and basalt
+- gel cove randomization
+- song for outcrop
+- sky labfrinth
 

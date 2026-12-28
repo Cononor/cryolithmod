@@ -4,7 +4,7 @@ using Terraria;
 using Terraria.ModLoader;
 using Terraria.ModLoader.IO;
 
-namespace Cryolith.Common.Systems
+namespace Cryolith.Common.Systems.BossDowned
 {
     public class BossDownedSystem : ModSystem
     {

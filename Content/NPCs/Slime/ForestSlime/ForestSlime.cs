@@ -42,8 +42,8 @@ namespace Cryolith.Content.NPCs.Slime.ForestSlime
         public override void ModifyNPCLoot(NPCLoot npcLoot)
         {
 
-            npcLoot.Add(ItemDropRule.Common(ModContent.ItemType<PlantFibre>(), 2, 1, 5));
-            npcLoot.Add(ItemDropRule.Common(ItemID.Gel, 1, 1, 3));
+            npcLoot.Add(ItemDropRule.Common(ModContent.ItemType<PlantFibre>(), 2, 1, 4));
+            npcLoot.Add(ItemDropRule.Common(ItemID.Gel, 1, 1, 4));
         }
 
         public override float SpawnChance(NPCSpawnInfo spawnInfo)
@@ -54,7 +54,7 @@ namespace Cryolith.Content.NPCs.Slime.ForestSlime
             if (spawnInfo.Player.ZoneForest)
             {
 
-                return baseChance * 1.09f;
+                return baseChance * 0.3f;
             }
 
             return 0f;

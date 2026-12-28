@@ -14,7 +14,7 @@ namespace Cryolith.Content.Items.Materials.Frigidfrag
             Item.value = Item.buyPrice(silver: 12);
             Item.rare = ItemRarityID.Blue;
             Item.autoReuse = true;
-            Item.maxStack = 999;
+            Item.maxStack = 9999;
         }
 
     }

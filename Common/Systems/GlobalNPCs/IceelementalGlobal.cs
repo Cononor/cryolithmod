@@ -13,7 +13,7 @@ namespace Cryolith.GlobalNPCs
 			if (npc.type == NPCID.IceElemental)
 			{
 				int myItemType = ModContent.ItemType<Frigidfrag>(); 
-				npcLoot.Add(ItemDropRule.Common(myItemType, 2)); 
+				npcLoot.Add(ItemDropRule.Common(myItemType, 3, 1, 6)); 
 			}
 		}
 	}

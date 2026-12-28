@@ -58,7 +58,7 @@ Items: {
 
 	Inkling: {
 		DisplayName: Inkling
-		Tooltip: 12% increased movement speed, 35% longer breath time but -5 defence. I have an inkling that this item is helpful... [Unobtainable]
+		Tooltip: 12% increased movement speed, 35% longer breath time but -5 defence. I have an inkling that this item is helpful...
 	}
 
 	Oceani: {
@@ -83,12 +83,12 @@ Items: {
 
 	BindingIcicle: {
 		DisplayName: Binding Icicle
-		Tooltip: Now includes a FREE expansion kit! Pick out replacement icicles when your originals give out [Unobtainable]
+		Tooltip: Also Known As The Bicicle [Unobtainable]
 	}
 
 	Frigidfrag: {
 		DisplayName: Frigid Fragment
-		Tooltip: Used to craft various frozen, frosty, and frigid objects [Unobtainable]
+		Tooltip: Used to craft various frozen, frosty, and frigid objects
 	}
 
 	Aerobar: {
@@ -138,7 +138,7 @@ Items: {
 
 	ArmEqui: {
 		DisplayName: Arm Of The Equinox
-		Tooltip: Balanced with the power of day and night [Unobtainable]
+		Tooltip: Balanced with the power of day and night [Unobtainablentnt]
 	}
 
 	FrostFists: {
@@ -180,6 +180,86 @@ Items: {
 		DisplayName: Fibre Helmet
 		Tooltip: Basic head protection made from woven plants
 	}
+
+	Citrinebar: {
+		DisplayName: Citrine Bars
+		Tooltip: ""
+	}
+
+	CitrineOres: {
+		DisplayName: Citrine Ore
+		Tooltip: ""
+	}
+
+	CitrineStaff: {
+		DisplayName: Citrine Staff
+		Tooltip: Shoots a volley of 4 demonic desert bolts
+	}
+
+	CitrineBreastPlate: {
+		DisplayName: Citrine Breast Plate
+		Tooltip: Increases max mana by 30
+	}
+
+	CitrineGreaves: {
+		DisplayName: Citrine Greaves
+		Tooltip: Increases max mana by 20
+	}
+
+	CitrineHelmet: {
+		DisplayName: Citrine Helmet
+		Tooltip: "Increases max mana by 25. Set Bonus: Increase magic damage by 10% and over 80 percent HP, increases magic damage by 15% "
+	}
+
+	CitrineAmulet: {
+		DisplayName: Citrine Amulet
+		Tooltip: Increases Speed, Health and Max Mana and Magic Crit Chance
+	}
+
+	CitriniusStaff: {
+		DisplayName: Citrinius Staff
+		Tooltip: ""
+	}
+
+	BasaltBlockItem: {
+		DisplayName: Basalt Block
+		Tooltip: ""
+	}
+
+	BasaltWallItem: {
+		DisplayName: Basalt Wall
+		Tooltip: ""
+	}
+
+	AeroNecklace: {
+		DisplayName: Aero Necklace
+		Tooltip: Buffs Jump and Move Speed, and under 20 percent HP further increases regen and speed
+	}
+
+	AccInfernos: {
+		DisplayName: Accolade Of The Infernos
+		Tooltip: Increases general magic power and applies Thorns and under 20 percent HP, increases speed and damage and applies Inferno
+	}
+
+	AeolusCharms: {
+		DisplayName: Aeolus Charm
+		Tooltip: Increases general mobility combined with a double jump and regen and under 20 percent HP, the ability is enhanced
+	}
+
+	AeroNecklaces: {
+		DisplayName: Aero Necklace
+		Tooltip: Buffs Jump and Move Speed, and under 20 percent HP further increases regen and speed
+	}
+
+	CitrineAmulets: {
+		DisplayName: Citrine Amulet
+		Tooltip: Decreases Mana cost and increases Max Mana and under 20 percent HP increases speed and decreases mana cost
+	}
+
+	SkyPact: {
+		DisplayName: Pact Of The Skyslayers
+		Tooltip: Uses the power of both the Aeolus Charm and Infernal Accolade for extreme power
+	}
 }
 
 NPCs: {
@@ -199,11 +279,38 @@ Projectiles: {
 	HomingIce.DisplayName: Homing Ice
 	Iceflail.DisplayName: Iceflail
 	Splicer.DisplayName: Splicer
+	CitrineStaffProj.DisplayName: Citrine Staff Proj
 }
 
-Tiles.AeroOre.MapEntry: Aero Ore
+Tiles: {
+	AeroOre.MapEntry: Aero Ore
+	CitrineOre.MapEntry: Citrine Ore
+	BasaltBlockTile.MapEntry: Basalt Block Tile
+}
 
 WorldGen: {
-	WorldGenTutorialOresPassMessage: Generating tutorial ores...
+	WorldGenTutorialOresPassMessage: Generating Aero ore...
 	AeropassMessage: Generating aerolite deposits...
+	ScarabShrineMessage: Erecting shrines to a fallen god...
+	IglooMessage: Forming igloos in the icy depths...
+	BuildingSpire: Hanging towers in the skies...
+	CravingSlimeCoves: Infesting caves with gel...
+	CarvingSlimyCovesMessages: Infesting caves with gel...
+	CitrineOreMessage: Forming sandy ores geodes...
+	ExcavatingNewCavesMessages: Creating massive tunnels...
+	BuildingHellBridgeMessages: Erecting evil bridges for a fallen world...
+	MakingRipoffDreadonLabs: Forging ripoff dreadon labs...
+}
+
+Biomes: {
+	BasaltBiome: {
+		DisplayName: Scorched Outcrop
+		TownNPCDialogueName: Scorched Outcrop
+	}
+
+	BasaltUndergroundBiome: {
+		DisplayName: Scorched Outcrop
+		TownNPCDialogueName: Scorched Outcrop
+		ScorchedOutcrop: Scorched Outcrop
+	}
 }

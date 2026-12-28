@@ -21,7 +21,7 @@ namespace Cryolith.Content.Items.Armour.AeroArmour
             Item.height = 18;
             Item.value = Item.buyPrice(gold: 1);
             Item.rare = ItemRarityID.Blue;
-            Item.defense = 1;
+            Item.defense = 3;
         }
 
         public override bool IsArmorSet(Item head, Item body, Item legs)
@@ -36,7 +36,7 @@ namespace Cryolith.Content.Items.Armour.AeroArmour
 
         public override void UpdateArmorSet(Player player)
         {
-            player.moveSpeed += 0.05f;
+            player.moveSpeed += 0.08f;
         }
 
         public override void AddRecipes()

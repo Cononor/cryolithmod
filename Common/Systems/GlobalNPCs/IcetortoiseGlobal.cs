@@ -13,7 +13,7 @@ namespace Cryolith.GlobalNPCs
 			if (npc.type == NPCID.IceTortoise)
 			{
 				int myItemType = ModContent.ItemType<Frigidfrag>(); 
-				npcLoot.Add(ItemDropRule.Common(myItemType, 3)); 
+				npcLoot.Add(ItemDropRule.Common(myItemType, 1, 2, 4)); 
 			}
 		}
 	}

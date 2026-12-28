@@ -58,7 +58,7 @@ namespace Cryolith.Content.NPCs.Slime.KelpySlime
             if (spawnInfo.Player.ZoneBeach)
             {
 
-                return baseChance * 1.09f;
+                return baseChance * 0.6f;
             }
 
             return 0f;
