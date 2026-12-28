@@ -13,7 +13,7 @@ namespace Cryolith.GlobalNPCs
 			if (npc.type == NPCID.Zombie)
 			{
 				int myItemType = ModContent.ItemType<PlantFibre>(); 
-				npcLoot.Add(ItemDropRule.Common(myItemType, 4, 0, 3)); 
+				npcLoot.Add(ItemDropRule.Common(myItemType, 4, 0, 2)); 
 			}
 		}
 	}

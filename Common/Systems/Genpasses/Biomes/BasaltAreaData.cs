@@ -4,9 +4,6 @@ using Terraria.ModLoader.IO;
 
 namespace Cryolith.Common.Systems.Genpasses.Biomes
 {
-    // Stores where the (single, randomly-placed) Basalt area actually ended
-    // up in this world, so other code - like the biome's IsBiomeActive check -
-    // can know its bounds without re-deriving them. Persists across save/load.
     public class BasaltAreaData : ModSystem
     {
         public static bool Generated { get; private set; } = false;
@@ -16,7 +13,6 @@ namespace Cryolith.Common.Systems.Genpasses.Biomes
         public static int MinY { get; private set; }
         public static int MaxY { get; private set; }
 
-        // Called once by BasaltAreaPass right after it finishes generating.
         public static void SetBounds(int minX, int maxX, int minY, int maxY)
         {
             MinX = minX;
@@ -26,8 +22,6 @@ namespace Cryolith.Common.Systems.Genpasses.Biomes
             Generated = true;
         }
 
-        // Small padding (in tiles) so the biome effect doesn't cut off
-        // exactly at the structure's literal edge - feels more natural.
         private const int Padding = 20;
 
         public static bool IsPlayerInside(Player player)

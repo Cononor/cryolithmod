@@ -20,12 +20,12 @@ namespace Cryolith.Content.Items.Armour.CitrineArmour
             Item.height = 18;
             Item.value = Item.buyPrice(gold: 2);
             Item.rare = ItemRarityID.Blue;
-            Item.defense = 7;
+            Item.defense = 8;
         }
 
         public override void UpdateEquip(Player player)
         {
-            player.statManaMax2 += 10; // increase max mana by 5 
+            player.statManaMax2 += 30; // increase max mana by 5 
         }
 
         public override void AddRecipes()

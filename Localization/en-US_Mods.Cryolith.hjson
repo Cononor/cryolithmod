@@ -58,7 +58,7 @@ Items: {
 
 	Inkling: {
 		DisplayName: Inkling
-		Tooltip: 12% increased movement speed, 35% longer breath time but -5 defence. I have an inkling that this item is helpful... [Unobtainable]
+		Tooltip: 12% increased movement speed, 35% longer breath time but -5 defence. I have an inkling that this item is helpful...
 	}
 
 	Oceani: {
@@ -83,12 +83,12 @@ Items: {
 
 	BindingIcicle: {
 		DisplayName: Binding Icicle
-		Tooltip: Now includes a FREE expansion kit! Pick out replacement icicles when your originals give out [Unobtainable]
+		Tooltip: Also Known As The Bicicle [Unobtainable]
 	}
 
 	Frigidfrag: {
 		DisplayName: Frigid Fragment
-		Tooltip: Used to craft various frozen, frosty, and frigid objects [Unobtainable]
+		Tooltip: Used to craft various frozen, frosty, and frigid objects
 	}
 
 	Aerobar: {
@@ -193,27 +193,27 @@ Items: {
 
 	CitrineStaff: {
 		DisplayName: Citrine Staff
-		Tooltip: Scepter Of The Citrinus
+		Tooltip: Shoots a volley of 4 demonic desert bolts
 	}
 
 	CitrineBreastPlate: {
 		DisplayName: Citrine Breast Plate
-		Tooltip: ""
+		Tooltip: Increases max mana by 30
 	}
 
 	CitrineGreaves: {
 		DisplayName: Citrine Greaves
-		Tooltip: ""
+		Tooltip: Increases max mana by 20
 	}
 
 	CitrineHelmet: {
 		DisplayName: Citrine Helmet
-		Tooltip: ""
+		Tooltip: "Increases max mana by 25. Set Bonus: Increase magic damage by 10% and over 80 percent HP, increases magic damage by 15% "
 	}
 
 	CitrineAmulet: {
 		DisplayName: Citrine Amulet
-		Tooltip: ""
+		Tooltip: Increases Speed, Health and Max Mana and Magic Crit Chance
 	}
 
 	CitriniusStaff: {
@@ -222,13 +222,43 @@ Items: {
 	}
 
 	BasaltBlockItem: {
-		DisplayName: Basalt Block Item
+		DisplayName: Basalt Block
 		Tooltip: ""
 	}
 
 	BasaltWallItem: {
-		DisplayName: Basalt Wall Item
+		DisplayName: Basalt Wall
 		Tooltip: ""
+	}
+
+	AeroNecklace: {
+		DisplayName: Aero Necklace
+		Tooltip: Buffs Jump and Move Speed, and under 20 percent HP further increases regen and speed
+	}
+
+	AccInfernos: {
+		DisplayName: Accolade Of The Infernos
+		Tooltip: Increases general magic power and applies Thorns and under 20 percent HP, increases speed and damage and applies Inferno
+	}
+
+	AeolusCharms: {
+		DisplayName: Aeolus Charm
+		Tooltip: Increases general mobility combined with a double jump and regen and under 20 percent HP, the ability is enhanced
+	}
+
+	AeroNecklaces: {
+		DisplayName: Aero Necklace
+		Tooltip: Buffs Jump and Move Speed, and under 20 percent HP further increases regen and speed
+	}
+
+	CitrineAmulets: {
+		DisplayName: Citrine Amulet
+		Tooltip: Decreases Mana cost and increases Max Mana and under 20 percent HP increases speed and decreases mana cost
+	}
+
+	SkyPact: {
+		DisplayName: Pact Of The Skyslayers
+		Tooltip: Uses the power of both the Aeolus Charm and Infernal Accolade for extreme power
 	}
 }
 
@@ -259,24 +289,28 @@ Tiles: {
 }
 
 WorldGen: {
-	WorldGenTutorialOresPassMessage: Generating tutorial ores...
+	WorldGenTutorialOresPassMessage: Generating Aero ore...
 	AeropassMessage: Generating aerolite deposits...
-	ScarabShrineMessage: Mods.Cryolith.WorldGen.ScarabShrineMessage
-	IglooMessage: Mods.Cryolith.WorldGen.IglooMessage
-	BuildingSpire: Mods.Cryolith.WorldGen.BuildingSpire
-	CravingSlimeCoves: Mods.Cryolith.WorldGen.CravingSlimeCoves
-	CarvingSlimyCovesMessages: Mods.Cryolith.WorldGen.CarvingSlimyCovesMessages
-	CitrineOreMessage: Mods.Cryolith.WorldGen.CitrineOreMessage
+	ScarabShrineMessage: Erecting shrines to a fallen god...
+	IglooMessage: Forming igloos in the icy depths...
+	BuildingSpire: Hanging towers in the skies...
+	CravingSlimeCoves: Infesting caves with gel...
+	CarvingSlimyCovesMessages: Infesting caves with gel...
+	CitrineOreMessage: Forming sandy ores geodes...
+	ExcavatingNewCavesMessages: Creating massive tunnels...
+	BuildingHellBridgeMessages: Erecting evil bridges for a fallen world...
+	MakingRipoffDreadonLabs: Forging ripoff dreadon labs...
 }
 
 Biomes: {
 	BasaltBiome: {
-		DisplayName: Basalt Biome
-		TownNPCDialogueName: the Basalt Biome
+		DisplayName: Scorched Outcrop
+		TownNPCDialogueName: Scorched Outcrop
 	}
 
 	BasaltUndergroundBiome: {
-		DisplayName: Basalt Underground Biome
-		TownNPCDialogueName: the Basalt Underground Biome
+		DisplayName: Scorched Outcrop
+		TownNPCDialogueName: Scorched Outcrop
+		ScorchedOutcrop: Scorched Outcrop
 	}
 }

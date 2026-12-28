@@ -2,11 +2,11 @@ using Terraria;
 using Terraria.ModLoader;
 using Terraria.ID;
 using Terraria.GameContent.Creative;
-using Cryolith.Content.Items.Materials.Oceani;
+using Cryolith.Content.Items.Placeables.Ore.Citrine;
 
 namespace Cryolith.Content.Items.Accessories.CitrineAmulet
 {
-    internal class CitrineAmulet : ModItem
+    internal class CitrineAmulets : ModItem
     {
         public override void SetStaticDefaults()
         {
@@ -22,28 +22,23 @@ namespace Cryolith.Content.Items.Accessories.CitrineAmulet
 
         public override void UpdateAccessory(Player player, bool hideVisual)
         {
-            // Reduces mana cost by 9%
-            player.manaCost -= 0.09f; 
-            
-            // Adds 30 max mana
-            player.statManaMax2 += 35;
+            player.manaCost -= 0.12f; 
+            player.statManaMax2 += 55;
 
-            // Under 20% health condition
             if (player.statLife < player.statLifeMax2 * 0.2f) 
             {
-                // Correct way to increase speed by 20% additively
-                player.moveSpeed += 0.20f; 
+                player.moveSpeed += 0.10f; 
+                player.manaCost -= 0.04f; 
             }
         }
 
         public override void AddRecipes()
         {
             Recipe recipe = CreateRecipe();
-            recipe.AddIngredient(ItemID.Coral, 3);
-            recipe.AddIngredient(ItemID.Seashell, 5);
-            recipe.AddIngredient(ItemID.SharkFin, 1);
-            recipe.AddIngredient(ModContent.ItemType<Oceani>(), 1);
-            recipe.AddTile(TileID.WorkBenches);
+            recipe.AddIngredient(ItemID.AntlionMandible, 3);
+            recipe.AddIngredient(ItemID.DesertFossil, 20);
+            recipe.AddIngredient(ModContent.ItemType<Citrinebar>(), 7);
+            recipe.AddTile(TileID.Anvils);
             recipe.Register();
         }
     }

@@ -16,7 +16,7 @@ namespace Cryolith.Content.Items.Materials.ArcheaicCore
             Item.value = Item.buyPrice(silver: 5); // 5 silver
             Item.rare = ItemRarityID.Blue;
             Item.autoReuse = true;
-            Item.maxStack = 999;
+            Item.maxStack = 9999;
         }
 
 

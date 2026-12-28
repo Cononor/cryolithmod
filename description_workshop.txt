@@ -1,14 +1,18 @@
-Cryolith is a small in-development mod that feautres some small content additions. 
+Cryolith is a small in-development content mod that feautres some additions. 
 
 It includes:
-- 4 accessories
-- 3 NPCs
-- 2 new armour sets
+- 5 accessories
+- 3 Monsters
+- 3 new armour sets
 - 4 new materials 
 - 9 new weapons
-- 1 New ore
+- 2 New ores
+- 9 new structures
+- 1 new biome
 
 made by unfinity :D
+
+V 1.1.0
 
 Github Repo - https://github.com/Cononor/cryolithmod
 Socials - https://linktr.ee/Unfinity__

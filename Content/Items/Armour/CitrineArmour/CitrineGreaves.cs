@@ -25,7 +25,7 @@ namespace Cryolith.Content.Items.Armour.CitrineArmour
 
         public override void UpdateEquip(Player player)
         {
-            player.statManaMax2 += 5; // increase max mana by 5 
+            player.statManaMax2 += 20; // increase max mana by 5 
         }
 
         public override void AddRecipes()

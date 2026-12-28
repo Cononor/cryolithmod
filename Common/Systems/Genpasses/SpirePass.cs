@@ -34,8 +34,8 @@ namespace Cryolith.Systems.Genpasses
 
     public class SpirePass : GenPass
     {
-        private const int MinStructuresToPlace = 1;
-        private const int MaxStructuresToPlace = 2;
+        private const int MinStructuresToPlace = 2;
+        private const int MaxStructuresToPlace = 5;
         private const int MaxAttempts = 100000;
         private const int MinDistanceFromSpawn = 150;
 
@@ -64,6 +64,15 @@ namespace Cryolith.Systems.Genpasses
             if (topHalfBottom <= minY)
                 topHalfBottom = minY + 1;
 
+            string[] spireStructures =
+            {
+                "Structures/Spire",
+                "Structures/SpireL",
+                "Structures/Spire2L", 
+                "Structures/Spire2"  
+            };
+
+
             while (placed < structuresToPlace && attempts < MaxAttempts)
             {
                 attempts++;
@@ -82,9 +91,10 @@ namespace Cryolith.Systems.Genpasses
                     continue; // don't overwrite an existing floating island or terrain
 
                 Point16 origin = new Point16(x, y);
+                string structurePath = spireStructures[WorldGen.genRand.Next(spireStructures.Length)];
 
                 Generator.GenerateStructure(
-                    "Structures/Spire",
+                    structurePath,
                     origin,
                     mod
                 );

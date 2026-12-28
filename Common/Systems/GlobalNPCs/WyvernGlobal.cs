@@ -13,7 +13,7 @@ namespace Cryolith.GlobalNPCs
 			if (npc.type == NPCID.WyvernHead)
 			{
 				int myItemType = ModContent.ItemType<AeroOres>(); 
-				npcLoot.Add(ItemDropRule.Common(myItemType, 1, 3, 6)); 
+				npcLoot.Add(ItemDropRule.Common(myItemType, 1, 12, 18)); 
 			}
 		}
 	}

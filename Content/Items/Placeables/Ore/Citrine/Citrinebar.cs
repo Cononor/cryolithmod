@@ -36,6 +36,7 @@ namespace Cryolith.Content.Items.Placeables.Ore.Citrine
         {
             CreateRecipe()
             .AddIngredient<CitrineOres>(2)
+            .AddIngredient(ItemID.Hellstone)
             .AddTile(TileID.Furnaces)
             .Register();
         }

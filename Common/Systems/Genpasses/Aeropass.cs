@@ -22,7 +22,7 @@ namespace Cryolith.Systems.Genpasses
 
         public override void ModifyWorldGenTasks(List<GenPass> tasks, ref double totalWeight)
         {
-            int shiniesIndex = tasks.FindIndex(genpass => genpass.Name.Equals("Shinies"));
+            int shiniesIndex = tasks.FindIndex(genpass => genpass.Name.Equals("Spawn Point"));
             if (shiniesIndex != -1)
             {
                 tasks.Insert(shiniesIndex + 1, new AeropassGenPass("World Gen Tutorial Ores (AeroOre)", 100f));

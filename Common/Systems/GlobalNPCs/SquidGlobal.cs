@@ -12,8 +12,9 @@ namespace Cryolith.GlobalNPCs
 		{
 			if (npc.type == NPCID.Squid)
 			{
+				/*
 				int myItemType = ModContent.ItemType<Oceani>(); 
-				npcLoot.Add(ItemDropRule.Common(myItemType, 3)); 
+				npcLoot.Add(ItemDropRule.Common(myItemType, 3)); */
 			}
 		}
 	}

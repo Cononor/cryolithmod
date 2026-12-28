@@ -13,7 +13,9 @@ namespace Cryolith.GlobalNPCs
 			if (npc.type == NPCID.Harpy)
 			{
 				int myItemType = ModContent.ItemType<AeroOres>(); 
-				npcLoot.Add(ItemDropRule.Common(myItemType, 2, 1, 2)); 
+				npcLoot.Add(ItemDropRule.Common(myItemType, 2, 2, 4));  /* num one is roll, 50 percnet chacne that it succeds
+				on success, drops 2-4 aerolite*/
+				
 			}
 		}
 	}

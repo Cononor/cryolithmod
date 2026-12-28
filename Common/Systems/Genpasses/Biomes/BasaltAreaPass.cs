@@ -6,6 +6,7 @@ using Terraria.WorldBuilding;
 using Terraria.IO;
 using Terraria.GameContent.Generation;
 using Cryolith.Content.Tiles.Basalt.BasaltBlock;
+using Cryolith.Content.Tiles.Basalt.BasaltWall;
 
 namespace Cryolith.Common.Systems.Genpasses.Biomes;
 
@@ -36,27 +37,30 @@ public class BasaltAreaPass : GenPass
 
         // small world 
         int boxCount = 1;
-        int boxWidth = 250;
-        int MinIsle = 19;
-        int MaxIsle = 25;
-        int pillarQuota = 15;
+        int boxWidth = 400;
+        int MinIsle = 25;
+        int MaxIsle = 35;
+        int pillarQuota = 25;
+        int HellStoneBlob = 9;
 
-        // large worlds
+        // large worlds 
         if (Main.maxTilesX >= 8400)
         {
-            boxWidth = 500;
-            MinIsle = 45;
-            MaxIsle = 57;
-            pillarQuota = 40;
+            boxWidth = 600;
+            MinIsle = 50;
+            MaxIsle = 60;
+            pillarQuota = 50;
+            HellStoneBlob = 12;
         }
 
         // medium worlds
         else if (Main.maxTilesX >= 6400)
         {
-            boxWidth = 360;
-            MinIsle = 32;
-            MaxIsle = 43;
-            pillarQuota = 25;
+            boxWidth = 500;
+            MinIsle = 40;
+            MaxIsle = 50;
+            pillarQuota = 40;
+            HellStoneBlob = 10;
         }
 
         int minX = 700;  // this and line 43 prevent these biomes from psawing in ash forests
@@ -65,14 +69,33 @@ public class BasaltAreaPass : GenPass
         for (int i = 0; i < boxCount; i++)
         {
             int randomX = WorldGen.genRand.Next(minX, maxX);
-            int topY = (int)Main.maxTilesY - 180;
-            int boxHeight = 150;
+            int topY = (int)Main.maxTilesY - 190;
+            int boxHeight = 190;
+            int clearStartY = topY + 40;  
             int IsleCount = WorldGen.genRand.Next(MinIsle, MaxIsle + 1);
             
+            for (int x = randomX; x < randomX + boxWidth; x++) // lines 77 - 81 index all tiels in the thingys, grid by grid, giving you a for loop that has all of 'tile' and their 'Tile' 
+            {
+                for (int y = topY; y < topY + boxHeight; y++)
+                {
+                    Tile tile = Main.tile[x, y];
+
+                    if (tile.HasTile && tile.TileType != TileID.Ash)
+                    {
+                        WorldGen.KillTile(x, y, noItem: true);
+                    }
+                
+                    if (tile.WallType != 0)
+                    {
+                        tile.WallType = 0;
+                    }
+                }
+            }
+
             // clearout add lava and smooth
             for (int x = randomX; x < randomX + boxWidth; x++)
             {
-                for (int y = topY; y < topY + boxHeight; y++)
+                for (int y = clearStartY; y < topY + boxHeight; y++)
                 {
                     int distanceFromLeft = x - randomX;
                     int distanceFromRight = (randomX + boxWidth) - x;
@@ -90,7 +113,7 @@ public class BasaltAreaPass : GenPass
                     Main.tile[x, y].ClearTile(); 
                     Main.tile[x, y].WallType = 0;
 
-                    if (y >= topY + 55) 
+                    if (y >= topY + 87)  // changed to be bigger
                     {
                         WorldGen.PlaceLiquid(x, y, (byte)LiquidID.Lava, (byte)255);
                     } 
@@ -127,7 +150,7 @@ public class BasaltAreaPass : GenPass
                             {
                                 if (!Main.tile[x, targetY].HasTile)
                                 {
-                                    WorldGen.PlaceWall(x, targetY, WallID.Stone, mute: true);
+                                    WorldGen.PlaceWall(x, targetY, ModContent.WallType<BasaltWallTile>(), mute: true);
                                 }           
                             }
                         }
@@ -169,7 +192,7 @@ public class BasaltAreaPass : GenPass
                         {
                             if (!Main.tile[pillarX, targetY].HasTile)
                             {
-                                WorldGen.PlaceWall(pillarX, targetY, WallID.Stone, mute: true);
+                                WorldGen.PlaceWall(pillarX, targetY,  ModContent.WallType<BasaltWallTile>(), mute: true);
                             }
                         }
    
@@ -236,7 +259,7 @@ public class BasaltAreaPass : GenPass
             for (int p = 0; p < pillarQuota + 3; p++) 
             {
                 int pillarCenterX = WorldGen.genRand.Next(randomX + 8, randomX + boxWidth - 8); 
-                int randomPillarHeight = WorldGen.genRand.Next(87, 115); 
+                int randomPillarHeight = WorldGen.genRand.Next(90, 152); 
                 int pillarTopY = (topY + boxHeight) - randomPillarHeight;
 
                 for (int pillarY = pillarTopY; pillarY < topY + boxHeight; pillarY++) 
@@ -262,17 +285,55 @@ public class BasaltAreaPass : GenPass
                 }
             }
 
-            // fill lava between pillars up to 30 blocks from bottom
-            int lavaCeilingY = (topY + boxHeight) - 30;
-            for (int x = randomX; x < randomX + boxWidth; x++)
+            // hellstone
+            for (int b = 0; b < HellStoneBlob; b++)
             {
-                for (int y = lavaCeilingY; y < topY + boxHeight; y++)
+                int radius = WorldGen.genRand.Next(6, 11);
+
+            int centerX = WorldGen.genRand.Next(randomX + radius, randomX + boxWidth - radius);
+            int centerY = WorldGen.genRand.Next(topY + radius, topY + 54);
+
+            int basaltShellThickness = 1;
+            int hellstoneRingThickness = 3;
+
+            int hellstoneRadius = radius - basaltShellThickness;
+            int lavaRadius = hellstoneRadius - hellstoneRingThickness;
+
+            for (int x = centerX - radius; x <= centerX + radius; x++)
+            {
+                for (int y = centerY - radius; y <= centerY + radius; y++)
                 {
-                    if (!Main.tile[x, y].HasTile)
+                    if (!WorldGen.InWorld(x, y, 10))
+                        continue;
+
+                    int dx = x - centerX;
+                    int dy = y - centerY;
+
+                    double dist = System.Math.Sqrt(dx * dx + dy * dy) + WorldGen.genRand.NextFloat(-1.1f, 1.1f);
+
+                    if (dist <= radius)
                     {
-                        WorldGen.PlaceLiquid(x, y, (byte)LiquidID.Lava, (byte)255);
+                        Main.tile[x, y].WallType = (ushort)ModContent.WallType<BasaltWallTile>();
+
+                        if (dist <= lavaRadius)
+                        {
+                            Main.tile[x, y].ClearTile();
+                            WorldGen.PlaceLiquid(x, y, (byte)LiquidID.Lava, 255);
+                        }
+                        else if (dist <= hellstoneRadius)
+                        {
+                            Main.tile[x, y].ResetToType(TileID.Hellstone);
+                            WorldGen.SquareTileFrame(x, y);
+                        }
+                        else
+                        {
+                            Main.tile[x, y].ResetToType((ushort)ModContent.TileType<BasaltBlockTile>());
+                            WorldGen.SquareTileFrame(x, y);
+                        }
                     }
                 }
+            }
+
             }
 
             // record biome pos

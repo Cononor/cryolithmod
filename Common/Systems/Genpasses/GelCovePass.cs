@@ -32,8 +32,8 @@ namespace Cryolith.Systems.Genpasses
 
     public class SlimeCovePass : GenPass
     {
-        private const int MinStructuresToPlace = 5;
-        private const int MaxStructuresToPlace = 7;
+        private const int MinStructuresToPlace = 6;
+        private const int MaxStructuresToPlace = 9;
         private const int MaxAttempts = 10000;
 
         public SlimeCovePass(string name, float loadWeight) : base(name, loadWeight) { }
@@ -59,6 +59,11 @@ namespace Cryolith.Systems.Genpasses
                     continue;
 
                 Point16 origin = new Point16(x, y);
+
+                var structurePath =  "Structures/slimecove";
+
+                if (!StructureBoundsHelper.IsStructureInBounds(structurePath, origin, mod))
+                    continue;
 
                 Generator.GenerateStructure(
                     "Structures/slimecove",

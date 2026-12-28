@@ -19,7 +19,7 @@ namespace Cryolith.Content.Items.Placeables.Ore.Citrine
         {
             Item.width = 12;
             Item.height = 12;
-            Item.maxStack = 999;
+            Item.maxStack = 9999;
             Item.consumable = true;
             Item.value = Item.buyPrice(copper: 80);
 

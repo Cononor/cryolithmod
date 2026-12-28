@@ -1,12 +1,10 @@
 using Terraria;
 using Terraria.ModLoader;
 using Terraria.ID;
-using Terraria.GameContent.Generation;
 using System.Collections.Generic;
 using Terraria.WorldBuilding;
 using Terraria.IO;
 using Terraria.Localization;
-using System;
 using Cryolith.Content.Tiles.Citrine;
 
 namespace Cryolith.Systems.Genpasses
@@ -22,9 +20,6 @@ namespace Cryolith.Systems.Genpasses
 
         public override void ModifyWorldGenTasks(List<GenPass> tasks, ref double totalWeight)
         {
-            // Insert after "Full Desert" (not "Shinies") since this ore is
-            // desert-restricted - the desert terrain needs to exist first,
-            // same reasoning as ScarabShrine.
             string insertAfterPassName = "Full Desert";
 
             int insertIndex = tasks.FindIndex(genpass => genpass.Name.Equals(insertAfterPassName));
@@ -43,22 +38,21 @@ namespace Cryolith.Systems.Genpasses
         {
             progress.Message = CitrineOrePassSystem.CitrineOreMessage.Value;
 
-            const double densityMultiplier = 5E-1;
-            int attempts = 5000;
+            const double densityMultiplier = 1.1;
 
             int minX = 50;
             int maxX = Main.maxTilesX - 50;
 
-            // CAVERN LAYER ONLY: Main.rockLayer is the boundary where
-            // caverns begin, and Main.maxTilesY - 200 keeps it clear of the
-            // underworld/lava near the very bottom.
             int minDepth = (int)Main.rockLayer;
             int maxDepth = Main.maxTilesY - 200;
 
-            int minRadius = 2;
-            int maxRadius = 3;
+            long searchArea = (long)(maxX - minX) * (maxDepth - minDepth);
+            int attempts = (int)((searchArea / 500.0) * densityMultiplier);
 
-            int oreTileType = ModContent.TileType<CitrineOre>();
+            int minRadius = 2;
+            int maxRadius = 5;
+
+            ushort oreTileType = (ushort)ModContent.TileType<CitrineOre>();
 
             for (int k = 0; k < attempts; k++)
             {
@@ -86,11 +80,11 @@ namespace Cryolith.Systems.Genpasses
                         {
                             Tile tile = Main.tile[x, y];
 
-                            tile.ClearEverything();
-                            tile.HasTile = true;
-                            tile.TileType = (ushort)oreTileType;
-
-                            WorldGen.SquareTileFrame(x, y, true);
+                            if (tile.HasTile && (tile.TileType == TileID.Sandstone || tile.TileType == TileID.HardenedSand))
+                            {
+                                tile.ResetToType(oreTileType);
+                                WorldGen.SquareTileFrame(x, y, true);
+                            }
                         }
                     }
                 }

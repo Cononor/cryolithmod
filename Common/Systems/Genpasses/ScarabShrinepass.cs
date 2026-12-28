@@ -60,6 +60,11 @@ namespace Cryolith.Systems.Genpasses
 
                 Point16 origin = new Point16(x, y);
 
+                var structurePath =  "Structures/ScarabShrine";
+
+                if (!StructureBoundsHelper.IsStructureInBounds(structurePath, origin, mod))
+                    continue;
+
                 Generator.GenerateStructure(
                     "Structures/ScarabShrine",
                     origin,

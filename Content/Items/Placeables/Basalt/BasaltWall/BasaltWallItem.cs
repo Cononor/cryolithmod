@@ -4,8 +4,7 @@ using Terraria.GameContent.Creative;
 using Terraria.ModLoader;
 using Cryolith.Content.Tiles.Basalt.BasaltWall;
 
-namespace Cryolith.Content.Items.Placeables
-.Basalt.BasaltWall
+namespace Cryolith.Content.Items.Placeables.Basalt.BasaltWall
 {
     internal class BasaltWallItem : ModItem
     {
@@ -19,7 +18,7 @@ namespace Cryolith.Content.Items.Placeables
         {
             Item.width = 12;
             Item.height = 12;
-            Item.maxStack = 999;
+            Item.maxStack = 9999;
             Item.consumable = true;
             Item.value = Item.buyPrice(copper: 2);
 

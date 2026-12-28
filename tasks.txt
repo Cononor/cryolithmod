@@ -1,43 +1,18 @@
 
-upd 2.0.0
-- basalt 1
-- oceani uses 3 (summoner set with whip)
+upd 1.1.0
 
-Basalt Biome
+- video
+- push to git / github
+- skybound and hellsent update
 
-- make baslt Wall sprite
-- fix dust in basalt wall tile and basalt block tile
 
-- Structures
-    - pipes
-    - refinery
-    - bridge
-    - Walls
-    - hellstone blobs
 
-upd 3.0.0 
+TBA
 
-- shroom, jungle and ocean
-- slime cove procedural
-- oceani summon
-- shroom slime
-- shroom neemies
-- box jellyfish
-- shroom ores 
-- shroom strucutres
-- smooth citrine
-- jungle and ocean
-- jungle village
-
-upd 4.0.0
-
-- skysource
-- blueheart made of air ocean and ice
-
-further down
-
-- gate gaurdian
-- the god dimension
-- the ocena dimension
-- prism that you get through gp to summon gate gaurdian
+- Ambush of the Ashes
+- Gravlarr PH boss
+- more uses for aero and citrine and basalt
+- gel cove randomization
+- song for outcrop
+- sky labfrinth
 

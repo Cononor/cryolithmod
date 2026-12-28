@@ -13,7 +13,7 @@ namespace Cryolith.GlobalNPCs
 			if (npc.type == NPCID.IcyMerman)
 			{
 				int myItemType = ModContent.ItemType<Frigidfrag>(); 
-				npcLoot.Add(ItemDropRule.Common(myItemType, 4)); 
+				npcLoot.Add(ItemDropRule.Common(myItemType, 2, 2, 4)); 
 			}
 		}
 	}

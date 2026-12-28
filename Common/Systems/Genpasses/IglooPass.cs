@@ -33,7 +33,7 @@ namespace Cryolith.Systems.Genpasses
     public class IglooPass : GenPass
     {
         private const int MinStructuresToPlace = 3;
-        private const int MaxStructuresToPlace = 4;
+        private const int MaxStructuresToPlace = 5;
         private const int MaxAttempts = 100000;
 
         public IglooPass(string name, float loadWeight) : base(name, loadWeight) { }
@@ -48,24 +48,32 @@ namespace Cryolith.Systems.Genpasses
             int placed = 0;
             int attempts = 0;
 
+            string[] spireStructures =
+            {
+                "Structures/igloo/RuinedIgloo",
+                "Structures/igloo/iglooL",
+                "Structures/igloo/igloo2L", 
+                "Structures/igloo/igloo2"  
+            };
+
             while (placed < structuresToPlace && attempts < MaxAttempts)
             {
                 attempts++;
 
                 int x = WorldGen.genRand.Next(0, Main.maxTilesX);
-
-                // UNDERGROUND layer specifically: between the surface and the
-                // cavern layer boundary. Below Main.rockLayer counts as
-                // caverns instead, which this deliberately excludes.
                 int y = WorldGen.genRand.Next((int)Main.worldSurface, (int)Main.rockLayer);
 
                 if (!IsUndergroundSnow(x, y))
                     continue;
 
                 Point16 origin = new Point16(x, y);
+                string structurePath = spireStructures[WorldGen.genRand.Next(spireStructures.Length)];
+
+                if (!StructureBoundsHelper.IsStructureInBounds(structurePath, origin, mod))
+                    continue;
 
                 Generator.GenerateStructure(
-                    "Structures/RuinedIgloo",
+                    structurePath,
                     origin,
                     mod
                 );
@@ -74,8 +82,6 @@ namespace Cryolith.Systems.Genpasses
             }
         }
 
-        // Checks the tile is snow/ice AND within the underground band (not
-        // caverns), same pattern as ScarabShrine's sandstone check.
         private bool IsUndergroundSnow(int x, int y)
         {
             if (y < Main.worldSurface || y > Main.rockLayer)

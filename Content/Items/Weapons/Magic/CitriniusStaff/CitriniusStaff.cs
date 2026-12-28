@@ -29,7 +29,7 @@ namespace Cryolith.Content.Items.Weapons.Magic.CitriniusStaff
         public override void SetDefaults()
         {
             // Establish Left-Click Defaults
-            Item.damage = 8;
+            Item.damage = 14;
             Item.mana = 7;
             Item.DamageType = DamageClass.Magic;
             Item.width = 54;

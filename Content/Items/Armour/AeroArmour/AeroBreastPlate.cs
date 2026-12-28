@@ -20,7 +20,7 @@ namespace Cryolith.Content.Items.Armour.AeroArmour
             Item.height = 18;
             Item.value = Item.buyPrice(gold: 1);
             Item.rare = ItemRarityID.Blue;
-            Item.defense = 4;
+            Item.defense = 6;
         }
 
         public override void UpdateEquip(Player player)

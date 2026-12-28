@@ -21,7 +21,7 @@ namespace Cryolith.Content.Items.Armour.CitrineArmour
             Item.height = 18;
             Item.value = Item.buyPrice(gold: 2);
             Item.rare = ItemRarityID.Blue;
-            Item.defense = 5;
+            Item.defense = 6;
         }
 
         public override bool IsArmorSet(Item head, Item body, Item legs)
@@ -31,16 +31,19 @@ namespace Cryolith.Content.Items.Armour.CitrineArmour
 
         public override void UpdateEquip(Player player)
         {
-            player.statManaMax2 += 5; // increase max mana by 5 
+            player.statManaMax2 += 25; // increase max mana by 5 
         }
 
         public override void UpdateArmorSet(Player player)
         {
-            if (player.statLife > player.statLifeMax2 * 0.9f) // over 80% health
+            if (player.statLife > player.statLifeMax2 * 0.8f) // over 80% health
             {
-                player.GetDamage(DamageClass.Magic) += 0.05f;
+                player.GetDamage(DamageClass.Magic) += 0.15f;
             }
+
+            player.GetDamage(DamageClass.Magic) += 0.10f;
         }
+
 
         public override void AddRecipes()
 		{
@@ -51,3 +54,13 @@ namespace Cryolith.Content.Items.Armour.CitrineArmour
 		}
     }
 }
+
+
+/*
+
+70 max mana
+21 def
+15 percent magic damage over 80 percent hp set
+10 percent amgic damage set
+
+*/
